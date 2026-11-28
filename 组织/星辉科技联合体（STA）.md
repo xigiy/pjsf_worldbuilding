@@ -1,6 +1,6 @@
 # 星辉科技联合体（STA）
 
-> StarfieldTechnologyTogether，简称 STA，星辉科技联合体。
+- **全称**：StarfieldTechnologyTogether，简称 STA，星辉科技联合体。
 
 - **性质**：科技联合体，掌握虚空基建与科研的核心技术。
 - **主角单位**：**主角所在的工作单位**（主角在此的基建部门任重要员工）。
