@@ -48,6 +48,7 @@ export const groups = [
       { text: '罗小黑战记副本', link: '/地点/罗小黑战记副本' },
       { text: '哪吒区', link: '/地点/哪吒区' },
       { text: '交通枢纽区', link: '/地点/交通枢纽区' },
+      { text: '碎岛区', link: '/地点/碎岛区' },
       { text: 'limbowiki与phigros分城', link: '/地点/limbowiki与phigros分城' }
     ]
   },

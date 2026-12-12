@@ -78,6 +78,7 @@ starfield（星之辉域）世界观百科。内容以 Markdown 存放于 Git，
 - [罗小黑战记副本](地点/罗小黑战记副本.md)
 - [哪吒区](地点/哪吒区.md)
 - [交通枢纽区](地点/交通枢纽区.md)
+- [碎岛区](地点/碎岛区.md)
 - [limbowiki与phigros分城](地点/limbowiki与phigros分城.md)
 
 ## 组织
