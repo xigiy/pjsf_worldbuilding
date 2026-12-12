@@ -55,7 +55,7 @@ export const groups = [
     text: '组织',
     items: [
       { text: 'starfield（维序组织）', link: '/组织/starfield' },
-      { text: '星辉科技联合体（STA）', link: '/组织/星辉科技联合体（STA）' },
+      { text: '星辉科技联合体（STA.tog）', link: '/组织/星辉科技联合体（STA.tog）' },
       { text: '原生物社会', link: '/组织/原生物社会' },
       { text: '辉原餐饮经营有限公司', link: '/组织/辉原餐饮经营有限公司' },
       {

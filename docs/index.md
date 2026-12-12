@@ -21,7 +21,7 @@ features:
     details: 能站住人的才算地方：主城、各区与分城。
     link: /索引#地点
   - title: 组织
-    details: 一帮人凑堆办正事：starfield、STA 与民生机构。
+    details: 一帮人凑堆办正事：starfield、STA.tog 与民生机构。
     link: /索引#组织
   - title: 事件
     details: 时间轴上的钉子：建城、事故与制度成型。
@@ -82,7 +82,7 @@ starfield（星之辉域）世界观百科。内容以 Markdown 存放于 Git，
 一帮人凑堆办正事。
 
 - [starfield（维序组织）](组织/starfield.md)
-- [星辉科技联合体（STA）](组织/星辉科技联合体（STA）.md)
+- [星辉科技联合体（STA.tog）](组织/星辉科技联合体（STA.tog）.md)
 - [原生物社会](组织/原生物社会.md)
 - [辉原餐饮经营有限公司](组织/辉原餐饮经营有限公司.md)
 - [StarlifeDoctor（恒星医生医疗保障有限公司）](组织/StarlifeDoctor（恒星医生医疗保障有限公司）.md)
