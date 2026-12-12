@@ -86,7 +86,8 @@ export const groups = [
       { text: '星辉铁路网', link: '/特色设定/星辉铁路网' },
       { text: 'voidwaveOS', link: '/特色设定/voidwaveOS' },
       { text: 'Starfield的AI', link: '/特色设定/Starfield的AI' },
-      { text: 'LMCARD', link: '/特色设定/LMCARD' }
+      { text: 'LMCARD', link: '/特色设定/LMCARD' },
+      { text: '辉灵智能空间', link: '/特色设定/辉灵智能空间' }
     ]
   }
 ]
