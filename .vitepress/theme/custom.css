@@ -1,14 +1,37 @@
 /**
- * 星之辉域设定集 · 主题微调
- * 只调品牌色、字体栈与首页卡片圆角，不改默认主题结构。
+ * 星之辉域设定集 · voidwaveOS 主题色
+ * 淡紫底 + 深靛紫文字 + 亮紫强调，首页大标题与胶囊按钮。
  */
 
 :root {
-  /* 品牌色：星辉紫（光晕渐变由默认主题自动派生） */
-  --vp-c-brand-1: #5b52c9;
-  --vp-c-brand-2: #6f66e0;
-  --vp-c-brand-3: #4a41b8;
-  --vp-c-brand-soft: rgba(111, 102, 224, 0.14);
+  /* 品牌色（亮紫） */
+  --vp-c-brand-1: #6d3ff5;
+  --vp-c-brand-2: #7d55ff;
+  --vp-c-brand-3: #5a2fd8;
+  --vp-c-brand-soft: rgba(109, 63, 245, 0.14);
+
+  /* 背景与文字：淡紫 / 深靛 */
+  --vp-c-bg: #f4f2fe;
+  --vp-c-bg-alt: #ece8fd;
+  --vp-c-bg-soft: #e9e4fc;
+  --vp-c-bg-elv: #fbf9ff;
+  --vp-c-text-1: #2b1b4a;
+  --vp-c-text-2: #4c3c74;
+  --vp-c-text-3: #7a6b9c;
+  --vp-c-divider: #ddd6f7;
+  --vp-c-border: #d8d0f5;
+  --vp-c-gutter: #ece8fd;
+
+  /* 按钮 */
+  --vp-button-brand-bg: #6d3ff5;
+  --vp-button-brand-hover-bg: #7d55ff;
+  --vp-button-brand-active-bg: #5a2fd8;
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-alt-bg: #e6e0fa;
+  --vp-button-alt-hover-bg: #dcd4f8;
+  --vp-button-alt-text: #2b1b4a;
+  --vp-button-alt-border: transparent;
 
   /* 中文优先字体栈 */
   --vp-font-family-base:
@@ -18,15 +41,95 @@
 }
 
 .dark {
-  --vp-c-brand-1: #a89fff;
-  --vp-c-brand-2: #8f85f5;
-  --vp-c-brand-3: #7168e2;
-  --vp-c-brand-soft: rgba(143, 133, 245, 0.16);
+  --vp-c-brand-1: #b49bff;
+  --vp-c-brand-2: #9d7dff;
+  --vp-c-brand-3: #8a63ff;
+  --vp-c-brand-soft: rgba(157, 125, 255, 0.18);
+
+  --vp-c-bg: #1a1330;
+  --vp-c-bg-alt: #211a3a;
+  --vp-c-bg-soft: #261e42;
+  --vp-c-bg-elv: #2b2249;
+  --vp-c-text-1: #efeaff;
+  --vp-c-text-2: #c8bdf0;
+  --vp-c-text-3: #9a8cc4;
+  --vp-c-divider: #362b58;
+  --vp-c-border: #3b2f60;
+  --vp-c-gutter: #211a3a;
+
+  --vp-button-brand-bg: #7d55ff;
+  --vp-button-brand-hover-bg: #9d7dff;
+  --vp-button-brand-active-bg: #6d3ff5;
+  --vp-button-alt-bg: #302651;
+  --vp-button-alt-hover-bg: #3a2f60;
+  --vp-button-alt-text: #efeaff;
 }
 
-/* 首页：卡片圆角与轻微悬浮 */
+/* 顶部导航：淡紫磨砂 */
+.VPNavBar {
+  background-color: rgba(244, 242, 254, 0.85) !important;
+  backdrop-filter: saturate(160%) blur(12px);
+}
+
+.dark .VPNavBar {
+  background-color: rgba(26, 19, 48, 0.85) !important;
+}
+
+.VPNavBar .title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* 首页 hero */
+.VPHero .name {
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--vp-c-text-1);
+  line-height: 1.1;
+}
+
+.VPHero .name .clip {
+  -webkit-text-fill-color: currentColor;
+  background: none;
+}
+
+.VPHero .text {
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+  line-height: 1.25;
+}
+
+.VPHero .tagline {
+  max-width: 34em;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+}
+
+/* 胶囊按钮 */
+.VPButton {
+  border-radius: 999px !important;
+  padding: 0 26px !important;
+  font-weight: 600 !important;
+}
+
+.VPButton.brand {
+  background: linear-gradient(135deg, #7a4cff 0%, #5a2fd8 100%) !important;
+  box-shadow: 0 8px 20px rgba(109, 63, 245, 0.28);
+}
+
+.VPButton.brand:hover {
+  box-shadow: 0 10px 26px rgba(109, 63, 245, 0.36);
+  transform: translateY(-1px);
+}
+
+/* 首页功能卡片 */
 .VPFeature {
-  border-radius: 14px;
+  border-radius: 18px;
+  background: var(--vp-c-bg-elv);
+  border: 1px solid var(--vp-c-divider);
   transition:
     border-color 0.25s,
     box-shadow 0.25s,
@@ -34,11 +137,29 @@
 }
 
 .VPFeature:hover {
-  box-shadow: 0 8px 24px rgba(91, 82, 201, 0.12);
-  transform: translateY(-2px);
+  border-color: var(--vp-c-brand-1);
+  box-shadow: 0 10px 28px rgba(109, 63, 245, 0.16);
+  transform: translateY(-3px);
 }
 
-/* 首页 hero 标语略微加强 */
-.VPHero .tagline {
-  max-width: 36em;
+.VPFeature .title {
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+/* 正文细节：链接与强调色 */
+.vp-doc a {
+  font-weight: 500;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.vp-doc h2 {
+  border-top-color: var(--vp-c-divider);
+}
+
+/* 侧边栏当前项 */
+.VPSidebarItem.is-active > .item .text {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
 }
