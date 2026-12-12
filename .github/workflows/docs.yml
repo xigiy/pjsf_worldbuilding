@@ -1,8 +1,9 @@
 name: Deploy Docs
 
-# 仓库仍为私有，默认不自动部署；转公开后在 Settings → Pages 选择 GitHub Actions，
-# 再手动运行本 workflow 即可。
+# 推送到 main 即构建并部署；也可在 Actions 页手动触发。
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
