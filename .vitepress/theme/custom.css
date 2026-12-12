@@ -1,109 +1,109 @@
-/**
- * 星之辉域设定集 · voidwaveOS 主题色
- * 淡紫底 + 深靛紫文字 + 亮紫强调，首页大标题与胶囊按钮。
- */
-
+/* 星之辉域设定集 · voidwaveOS-embed 主题色（取自 Ha docs 同款配色） */
 :root {
-  /* 品牌色（亮紫） */
-  --vp-c-brand-1: #6d3ff5;
-  --vp-c-brand-2: #7d55ff;
-  --vp-c-brand-3: #5a2fd8;
-  --vp-c-brand-soft: rgba(109, 63, 245, 0.14);
+  /* 品牌色（紫） */
+  --vp-c-brand-1: #6d4bb0;
+  --vp-c-brand-2: #7d5cc4;
+  --vp-c-brand-3: #8f70d6;
+  --vp-c-brand-soft: rgba(109, 75, 176, 0.14);
 
-  /* 背景与文字：淡紫 / 深靛 */
-  --vp-c-bg: #f4f2fe;
-  --vp-c-bg-alt: #ece8fd;
-  --vp-c-bg-soft: #e9e4fc;
-  --vp-c-bg-elv: #fbf9ff;
-  --vp-c-text-1: #2b1b4a;
-  --vp-c-text-2: #4c3c74;
-  --vp-c-text-3: #7a6b9c;
-  --vp-c-divider: #ddd6f7;
-  --vp-c-border: #d8d0f5;
-  --vp-c-gutter: #ece8fd;
+  /* 背景 */
+  --vp-c-bg: #faf8ff;
+  --vp-c-bg-alt: #f3effb;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f6f2fb;
+
+  /* 文字 */
+  --vp-c-text-1: #2b1a4e;
+  --vp-c-text-2: #574a73;
+  --vp-c-text-3: #8a7ca8;
+
+  /* 边框 */
+  --vp-c-border: #e5dcf2;
+  --vp-c-divider: #eae3f4;
+  --vp-c-gutter: #f3effb;
 
   /* 按钮 */
-  --vp-button-brand-bg: #6d3ff5;
-  --vp-button-brand-hover-bg: #7d55ff;
-  --vp-button-brand-active-bg: #5a2fd8;
+  --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-bg: #5c3d99;
   --vp-button-brand-border: transparent;
   --vp-button-brand-text: #ffffff;
-  --vp-button-alt-bg: #e6e0fa;
-  --vp-button-alt-hover-bg: #dcd4f8;
-  --vp-button-alt-text: #2b1b4a;
+  --vp-button-alt-bg: #efe9f9;
+  --vp-button-alt-hover-bg: #e7dff5;
+  --vp-button-alt-text: #2b1a4e;
   --vp-button-alt-border: transparent;
 
-  /* 中文优先字体栈 */
+  /* Hero 标题渐变 */
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+  --vp-home-hero-name-background: linear-gradient(120deg, #6d4bb0, #9b7fd8);
+
+  /* 代码块 */
+  --vp-code-block-bg: #f6f2fb;
+  --vp-code-bg: #f0eaf8;
+
+  /* 字体 */
   --vp-font-family-base:
-    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
-    'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC',
-    'WenQuanYi Micro Hei', sans-serif;
+    -apple-system, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei',
+    'Noto Sans SC', sans-serif;
 }
 
+/* 深色模式品牌色 */
 .dark {
-  --vp-c-brand-1: #b49bff;
-  --vp-c-brand-2: #9d7dff;
-  --vp-c-brand-3: #8a63ff;
-  --vp-c-brand-soft: rgba(157, 125, 255, 0.18);
+  --vp-c-brand-1: #b9a0e8;
+  --vp-c-brand-2: #a88fe0;
+  --vp-c-brand-3: #977bd6;
+  --vp-c-brand-soft: rgba(185, 160, 232, 0.18);
 
-  --vp-c-bg: #1a1330;
-  --vp-c-bg-alt: #211a3a;
-  --vp-c-bg-soft: #261e42;
-  --vp-c-bg-elv: #2b2249;
-  --vp-c-text-1: #efeaff;
-  --vp-c-text-2: #c8bdf0;
-  --vp-c-text-3: #9a8cc4;
-  --vp-c-divider: #362b58;
-  --vp-c-border: #3b2f60;
-  --vp-c-gutter: #211a3a;
-
-  --vp-button-brand-bg: #7d55ff;
-  --vp-button-brand-hover-bg: #9d7dff;
-  --vp-button-brand-active-bg: #6d3ff5;
-  --vp-button-alt-bg: #302651;
-  --vp-button-alt-hover-bg: #3a2f60;
-  --vp-button-alt-text: #efeaff;
+  --vp-c-bg: #1b1430;
+  --vp-c-bg-alt: #221a3b;
+  --vp-c-bg-elv: #2a2047;
+  --vp-c-bg-soft: #251d40;
+  --vp-c-text-1: #f0eaff;
+  --vp-c-text-2: #c4b6e4;
+  --vp-c-text-3: #9686bd;
+  --vp-c-border: #382b5c;
+  --vp-c-divider: #3d3062;
+  --vp-c-gutter: #221a3b;
+  --vp-button-brand-text: #1b1430;
 }
 
-/* 顶部导航：淡紫磨砂 */
-.VPNavBar {
-  background-color: rgba(244, 242, 254, 0.85) !important;
-  backdrop-filter: saturate(160%) blur(12px);
+/* 顶部 3px 渐变线 */
+.VPNav::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #6d4bb0, #b9a0e8, #8ab4f8);
+  z-index: 40;
+  pointer-events: none;
 }
 
-.dark .VPNavBar {
-  background-color: rgba(26, 19, 48, 0.85) !important;
-}
-
-.VPNavBar .title {
+.VPNavBarTitle .title {
   font-weight: 700;
-  letter-spacing: 0.02em;
 }
 
 /* 首页 hero */
 .VPHero .name {
-  font-size: clamp(2.6rem, 6vw, 4rem);
   font-weight: 800;
-  letter-spacing: -0.02em;
-  color: var(--vp-c-text-1);
-  line-height: 1.1;
+  letter-spacing: -0.01em;
 }
 
 .VPHero .name .clip {
-  -webkit-text-fill-color: currentColor;
-  background: none;
+  -webkit-text-fill-color: transparent;
+  background: var(--vp-home-hero-name-background);
+  -webkit-background-clip: text;
+  background-clip: text;
 }
 
 .VPHero .text {
-  font-size: clamp(1.5rem, 4vw, 2.4rem);
   font-weight: 700;
-  color: var(--vp-c-brand-1);
-  line-height: 1.25;
+  color: var(--vp-c-text-1);
 }
 
 .VPHero .tagline {
   max-width: 34em;
-  font-size: 1.05rem;
   line-height: 1.7;
   color: var(--vp-c-text-2);
 }
@@ -116,18 +116,16 @@
 }
 
 .VPButton.brand {
-  background: linear-gradient(135deg, #7a4cff 0%, #5a2fd8 100%) !important;
-  box-shadow: 0 8px 20px rgba(109, 63, 245, 0.28);
+  box-shadow: 0 8px 20px rgba(109, 75, 176, 0.24);
 }
 
 .VPButton.brand:hover {
-  box-shadow: 0 10px 26px rgba(109, 63, 245, 0.36);
-  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109, 75, 176, 0.32);
 }
 
-/* 首页功能卡片 */
+/* 首页卡片 */
 .VPFeature {
-  border-radius: 18px;
+  border-radius: 16px;
   background: var(--vp-c-bg-elv);
   border: 1px solid var(--vp-c-divider);
   transition:
@@ -138,24 +136,19 @@
 
 .VPFeature:hover {
   border-color: var(--vp-c-brand-1);
-  box-shadow: 0 10px 28px rgba(109, 63, 245, 0.16);
-  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(109, 75, 176, 0.14);
+  transform: translateY(-2px);
 }
 
-.VPFeature .title {
-  font-weight: 700;
-  color: var(--vp-c-text-1);
+/* 正文：表格与引用块 */
+.vp-doc table {
+  display: table;
+  width: 100%;
 }
 
-/* 正文细节：链接与强调色 */
-.vp-doc a {
-  font-weight: 500;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-
-.vp-doc h2 {
-  border-top-color: var(--vp-c-divider);
+.vp-doc blockquote {
+  border-left-color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
 }
 
 /* 侧边栏当前项 */
