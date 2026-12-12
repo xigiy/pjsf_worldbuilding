@@ -4,7 +4,7 @@
 
 ## 项目概述
 
-通过聊天访谈，把用户脑中模糊的小说设定挖出来、聊具体，再按**百科体**规范归档进 Git 仓库，由 **MkDocs Material** 渲染成静态百科站，实现持久化、可检索与可发布。设定分为六大类：世界观 / 角色 / 地点 / 组织 / 事件 / 特色设定。
+通过聊天访谈，把用户脑中模糊的小说设定挖出来、聊具体，再按**百科体**规范归档进 Git 仓库，由 **VitePress** 渲染成静态百科站，实现持久化、可检索与可发布。设定分为六大类：世界观 / 角色 / 地点 / 组织 / 事件 / 特色设定。
 
 ## 目录结构
 
@@ -12,10 +12,15 @@
 pjsf_worldbuilding/
 ├── AGENTS.md         # 本页：面向 AI 的写作与归纳总指导
 ├── README.md         # 项目说明与会话流程
-├── mkdocs.yml        # 站点配置（含 nav，新增条目须同步）
+├── package.json      # 依赖与命令（npm run docs:dev / docs:build）
+├── .vitepress/       # 站点配置与主题
+│   ├── config.mts    # 站点配置（srcDir = docs，含中文界面文案）
+│   ├── nav-data.mjs  # nav / 侧边栏数据（新增条目须同步）
+│   └── theme/        # 扩展默认主题 + 自定义 CSS
+├── scripts/build_public.py      # 公开版构建（剔除二创条目）
 ├── .github/workflows/docs.yml   # GitHub Pages 部署（目前仅手动触发）
-└── docs/             # 站点内容根（docs_dir）
-    ├── index.md      # 首页
+└── docs/             # 站点内容根（srcDir）
+    ├── index.md      # 首页（layout: home）
     ├── 索引.md        # 全库总索引
     ├── 时间轴.md      # 事件时间轴
     ├── 关键词目录.md   # 关键词总表
@@ -31,12 +36,17 @@ git clone https://github.com/xigiy/pjsf_worldbuilding.git
 # 目录已存在且非空：拉取，不重复 clone
 git pull
 
-# 本地预览（需 mkdocs-material）
-python3 -m venv .venv-docs && .venv-docs/bin/pip install mkdocs-material
-.venv-docs/bin/mkdocs serve      # http://127.0.0.1:8000
+# 安装依赖（首次或 package.json 变更后）
+npm install
 
-# 构建检查（严格模式，warning 即失败）
-.venv-docs/bin/mkdocs build --strict
+# 本地预览
+npm run docs:dev                 # http://127.0.0.1:5173/pjsf_worldbuilding/
+
+# 构建检查（要求无死链等 warning）
+npm run docs:build
+
+# 公开版构建（剔除二创条目，产物在 .build/dist）
+python3 scripts/build_public.py
 
 # 结束会话存档
 git add . && git commit -m "save: 会话存档" && git push
@@ -64,13 +74,13 @@ git add . && git commit -m "save: 会话存档" && git push
 5. 中文内容用全角标点；英文专名/技术名/协议名（MIT、GPL v3）与 URL 保留原文。
 6. **关联条目**：正文末尾固定 `## 关联条目`，下接无序列表，逐条写成 Markdown 相对链接 `- [类别/条目名](../类别/条目名.md)（补注）`；无则写 `- 无`。
 7. **引用即链接**：正文中提到其他条目时，一律写成相对链接 `[类别/条目名](../类别/条目名.md)`，不得留裸引用。
-8. **事件**：信息框中固定含"时间"字段（公元年份或叙事现实日期）；新增事件后同步在 `docs/时间轴.md` 按时间追加一行，并把该页加进 `mkdocs.yml` 的 nav。
+8. **事件**：信息框中固定含"时间"字段（公元年份或叙事现实日期）；新增事件后同步在 `docs/时间轴.md` 按时间追加一行，并把该页加进 `.vitepress/nav-data.mjs` 的对应分类。
 
 ## 站点规范
 
-- 所有词条必须在 `docs/` 内；`docs/_规则.md` 已在 `mkdocs.yml` 的 `exclude_docs` 中排除，不进站。
-- 新增／改名／删除条目后，同步更新三处：`docs/索引.md`、`docs/关键词目录.md`、`mkdocs.yml` 的 `nav`。三者缺一即视为未完成归档。
-- nav 中每个分类下的条目顺序，与该分类在 `docs/索引.md` 中的顺序保持一致。
+- 所有词条必须在 `docs/` 内；各目录的 `_规则.md` 已在 `.vitepress/config.mts` 的 `srcExclude` 中排除，不进站。
+- 新增／改名／删除条目后，同步更新三处：`docs/索引.md`、`docs/关键词目录.md`、`.vitepress/nav-data.mjs` 的 `groups`。三者缺一即视为未完成归档。
+- `nav-data.mjs` 中每个分类下的条目顺序，与该分类在 `docs/索引.md` 中的顺序保持一致。
 
 ## 关键词规范
 
@@ -94,15 +104,16 @@ git add . && git commit -m "save: 会话存档" && git push
 
 ### 归档
 1. 在目标文件夹写入／改写独立 `.md` 文件（格式见上）。
-2. 同步 `docs/索引.md`、`docs/关键词目录.md`、`mkdocs.yml` 的 `nav`。
+2. 同步 `docs/索引.md`、`docs/关键词目录.md`、`.vitepress/nav-data.mjs` 的 `groups`。
 3. 事件类同步 `docs/时间轴.md`。
-4. 本地跑一次 `mkdocs build --strict`，确保无 warning。
+4. 本地跑一次 `npm run docs:build`，确保无死链等 warning。
 5. commit，message 格式：`add: [类别]-[条目名]`；批量改写用 `refactor: [说明]`。
 6. 回复"已归档：条目名"，不贴全文。
 
 ### 发布
 - 仓库当前为私有，**不自动部署**；`.github/workflows/docs.yml` 只有 `workflow_dispatch`。
-- 转公开后：仓库 Settings → Pages 选择 GitHub Actions，再手动运行该 workflow，即发布到 `https://xigiy.github.io/pjsf_worldbuilding/`。
+- 站点由 VitePress 构建；公开版由 `python3 scripts/build_public.py` 生成（复制 `docs/` 到 `.build/docs`、剔除二创条目、调用 `vitepress build` 输出到 `.build/dist`）。
+- 转公开后：仓库 Settings → Pages 选择 GitHub Actions，再手动运行该 workflow（脚本跑完只上传 `.build/dist`），即发布到 `https://xigiy.github.io/pjsf_worldbuilding/`。
 
 ## 数据安全与容错
 

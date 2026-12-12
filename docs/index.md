@@ -1,6 +1,37 @@
-# 星之辉域设定集
+---
+layout: home
 
-starfield（星之辉域）世界观百科。内容以 Markdown 存放于 Git，由 MkDocs Material 渲染；所有条目按世界观、角色、地点、组织、事件、特色设定六类归档。
+hero:
+  name: 星之辉域设定集
+  text: starfield（星之辉域）世界观百科
+  tagline: 虚空是想法与世界的容器，这里记录它在设定里的样子
+  actions:
+    - theme: brand
+      text: 开始阅读
+      link: /索引
+
+features:
+  - title: 世界观
+    details: 世界的底规则：虚空、副本、法则与时间基准。
+    link: /索引#世界观
+  - title: 角色
+    details: 一起过日子的人：星溯、汐际、过清风。
+    link: /索引#角色
+  - title: 地点
+    details: 能站住人的才算地方：主城、各区与分城。
+    link: /索引#地点
+  - title: 组织
+    details: 一帮人凑堆办正事：starfield、STA 与民生机构。
+    link: /索引#组织
+  - title: 事件
+    details: 时间轴上的钉子：建城、事故与制度成型。
+    link: /索引#事件
+  - title: 特色设定
+    details: 这世界的怪脾气：显影、分身、铁路与兼容层。
+    link: /索引#特色设定
+---
+
+starfield（星之辉域）世界观百科。内容以 Markdown 存放于 Git，由 VitePress 渲染成静态站；所有条目按世界观、角色、地点、组织、事件、特色设定六类归档。
 
 ## 关于本设定集
 
