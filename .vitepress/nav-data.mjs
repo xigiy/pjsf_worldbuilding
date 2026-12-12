@@ -89,5 +89,12 @@ export const groups = [
       { text: 'LMCARD', link: '/特色设定/LMCARD' },
       { text: '辉灵智能空间', link: '/特色设定/辉灵智能空间' }
     ]
+  },
+  {
+    text: '风物特产',
+    items: [
+      { text: '星辉石系', link: '/风物特产/星辉石系' },
+      { text: '核心晶材', link: '/风物特产/核心晶材' }
+    ]
   }
 ]

@@ -29,9 +29,12 @@ features:
   - title: 特色设定
     details: 这世界的怪脾气：显影、分身、铁路与兼容层。
     link: /索引#特色设定
+  - title: 风物特产
+    details: 这世界的家当：晶材、合金、砂料等具体物件。
+    link: /索引#风物特产
 ---
 
-starfield（星之辉域）世界观百科。内容以 Markdown 存放于 Git，由 VitePress 渲染成静态站；所有条目按世界观、角色、地点、组织、事件、特色设定六类归档。
+starfield（星之辉域）世界观百科。内容以 Markdown 存放于 Git，由 VitePress 渲染成静态站；所有条目按世界观、角色、地点、组织、事件、特色设定、风物特产七类归档。
 
 ## 关于本设定集
 
@@ -111,3 +114,10 @@ starfield（星之辉域）世界观百科。内容以 Markdown 存放于 Git，
 - [voidwaveOS](特色设定/voidwaveOS.md)
 - [Starfield的AI](特色设定/Starfield的AI.md)
 - [LMCARD](特色设定/LMCARD.md)
+
+## 风物特产
+
+这世界的家当。
+
+- [星辉石系](风物特产/星辉石系.md)
+- [核心晶材](风物特产/核心晶材.md)
