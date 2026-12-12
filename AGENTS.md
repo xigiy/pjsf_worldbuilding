@@ -111,9 +111,10 @@ git add . && git commit -m "save: 会话存档" && git push
 6. 回复"已归档：条目名"，不贴全文。
 
 ### 发布
-- 仓库当前为私有，**不自动部署**；`.github/workflows/docs.yml` 只有 `workflow_dispatch`。
-- 站点由 VitePress 构建；公开版由 `python3 scripts/build_public.py` 生成（复制 `docs/` 到 `.build/docs`、剔除二创条目、调用 `vitepress build` 输出到 `.build/dist`）。
-- 转公开后：仓库 Settings → Pages 选择 GitHub Actions，再手动运行该 workflow（脚本跑完只上传 `.build/dist`），即发布到 `https://xigiy.github.io/pjsf_worldbuilding/`。
+- 仓库已公开，Pages 源为 GitHub Actions；**推送到 `main` 即自动构建并部署**，也可在 Actions 页手动触发 `Deploy Docs`。
+- 站点由 VitePress 构建；公开版由 `python3 scripts/build_public.py` 生成（复制 `docs/` 到 `.build/docs`、剔除二创条目、调用 `vitepress build` 输出到 `.build/dist`），workflow 只上传该产物。
+- 线上地址：`https://xigiy.github.io/pjsf_worldbuilding/`；发布的是公开版（不含二创词条）。
+- 本地产物不入库：`node_modules/`、`.vitepress/dist/`、`.build/` 均已忽略。
 
 ## 数据安全与容错
 
