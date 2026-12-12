@@ -9,7 +9,6 @@ exclude_docs: |
 
 nav:
   - 首页: index.md
-  - 入口: 入口.md
   - 总索引: 索引.md
   - 时间轴: 时间轴.md
   - 关键词目录: 关键词目录.md
